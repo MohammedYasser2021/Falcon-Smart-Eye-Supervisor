@@ -1,0 +1,3 @@
+*, *::after, *::before, body{
+    font-family: "Cairo", serif !important;
+}
